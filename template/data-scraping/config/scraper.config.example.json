@@ -1,0 +1,20 @@
+{
+  "project_type": "data-scraping",
+  "source": {
+    "name": "example-source",
+    "target_url": "https://example.com"
+  },
+  "desired_fields": ["field_a", "field_b", "field_c"],
+  "azure_storage": {
+    "input_path": "azure://container/pipeline/input/",
+    "output_path": "azure://container/pipeline/output/scraping-json/"
+  },
+  "local_test": {
+    "input_dir": "./local/input",
+    "output_dir": "./local/output"
+  },
+  "deployment": {
+    "schedule": "0 */6 * * *",
+    "runner": "cloud-function-or-scheduled-job"
+  }
+}
